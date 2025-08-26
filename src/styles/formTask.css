@@ -1,0 +1,50 @@
+.form-task{
+    position: fixed;   
+    top: 0;
+    right: -999999999999999999px;
+    height: 100%;
+    width: 500px;
+    border-left: 5px solid #1C352D;
+    background-color: #EEEFE0;
+    color: #1C352D;
+    padding: 2rem;
+    transition: right 0.3s ease-in-out;
+}
+
+.form-task.visible {
+    right: 0;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-section label {
+    margin-bottom: 7px;
+    font-size: 18px;
+}
+
+.form-section input, textarea {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: 'Arial', sans-serif;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+
+.btn-add-task {
+    background-color: #2F5249;
+    width: 150px;
+    margin-top: 20px;
+    border-radius: 15px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.btn-add-task:hover {
+    background-color: #1C352D;
+}
