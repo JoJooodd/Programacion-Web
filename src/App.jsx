@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef } from "react";
 import "./App.css";
 import TaskForm from "./components/formAddTask.jsx";
 import SideBar from "./components/sideBar.jsx";
@@ -7,12 +7,12 @@ import CardTask from "./components/cardTask.jsx";
 function App() {
   const [tasks, setTasks] = useState([]);
   const [showForm, setShowForm] = useState(false);
+  const nextIdRef = useRef(1);
 
   const handleAddTask = (task) => {
-    setTasks((prev) => {
-      const newId = prev.length > 0 ? prev[prev.length - 1].id + 1 : 1;
-      return [...prev, { id: newId, ...task }];
-    });
+    const id = nextIdRef.current++;
+    setTasks(prev => [...prev, { id, status: false, ...task }]);
+    setShowForm(false);
   };
 
   const handleToggleStatus = (id) => {
@@ -21,10 +21,14 @@ function App() {
     );
   };
 
+  const handleDeleteTask = (id) => {
+    setTasks(prev => prev.filter(t => t.id !== id));
+  };
+
   return (
     <>
       <div>
-        <SideBar />
+        <SideBar onToggleForm={() => setShowForm(s => !s)} />
 
         <div className="task-list">
           {tasks.map((t) => (
@@ -35,14 +39,11 @@ function App() {
               date={t.date}
               description={t.description}
               status={t.status}
-              onToggle={handleToggleStatus}
+              onToggle={() => handleToggleStatus(t.id)}
+              onDelete={() => handleDeleteTask(t.id)}
             />
           ))}
         </div>
-
-        <button onClick={() => setShowForm((prev) => !prev)}>
-          {showForm ? "Ocultar Formulario" : "Ingresar Estudiante"}
-        </button>
 
         <TaskForm onAdd={handleAddTask} show={showForm} />
       </div>

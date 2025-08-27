@@ -1,7 +1,7 @@
 import '../styles/sideBar.css';
 
 
-export default function SideBar(){
+export default function SideBar({onToggleForm}) {
     return(
         <div className="sidebar">
             <h2>T</h2>
@@ -16,7 +16,8 @@ export default function SideBar(){
             <h2>E</h2>
             <h2>R</h2>
 
-            <button><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" 
+            <button type="button" onClick={onToggleForm}>
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" 
                 height="2rem" width="1.5rem" xmlns="http://www.w3.org/2000/svg"><path 
                 d="M678.3 642.4c24.2-13 51.9-20.4 81.4-20.4h.1c3 0 4.4-3.6 2.2-5.6a371.67 371.67 
                 0 0 0-103.7-65.8c-.4-.2-.8-.3-1.2-.5C719.2 505 759.6 431.7 759.6 
@@ -28,7 +29,8 @@ export default function SideBar(){
                 1 683.9 349c0 45.9-17.9 89.1-50.3 121.6C601.1 503.1 558 521 512.2 521zM880 
                 759h-84v-84c0-4.4-3.6-8-8-8h-56c-4.4 0-8 3.6-8 8v84h-84c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 
                 8h84v84c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8v-84h84c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8z"></path>
-                </svg></button>
+                </svg>
+            </button>
         </div>
     );
 }

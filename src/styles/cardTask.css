@@ -19,6 +19,8 @@
     text-align: left;
     margin: 0.5rem 0 0.5rem 2rem;
     gap: 10px;
+    width: 58rem;
+    max-width: 58rem;
 }
 
 .card-task .details strong {
@@ -63,3 +65,17 @@
     overflow-wrap: break-word; 
     white-space: normal; 
 }
+
+.btn-delete button{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: black;
+    cursor: pointer;
+    margin: 2.5rem 0 0 1rem;
+}
+.btn-delete button:hover {
+    color: red;
+    transform: scale(1.3);
+}
+
