@@ -1,5 +1,9 @@
 # 📁 Web Programming  💻
 
+## CloudFront CDN URL for live preview
+
+https://d1diwekb1zbscv.cloudfront.net
+
 ## Hooks used and why
 
 This app uses React hooks to manage UI state, derive filtered data, and persist everything across page reloads.
