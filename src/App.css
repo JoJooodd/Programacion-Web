@@ -27,3 +27,29 @@ button:hover {
   justify-content: center;
   margin-top: 20px;
 }
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 2rem 0 10rem;
+}
+
+.filters button {
+  border: 2px solid #EEEFE0;
+  background-color: #3E3F5B;
+  padding: .5rem .75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease;
+}
+
+.filters button:hover { 
+  background-color: #5C7285; 
+}
+
+.filters .active {
+  border-color: #50727B;
+  background-color: #5C7285;
+  font-weight: 600;
+}
+

@@ -18,7 +18,7 @@ export default function SideBar({onToggleForm}) {
 
             <button type="button" onClick={onToggleForm}>
                 <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" 
-                height="2rem" width="1.5rem" xmlns="http://www.w3.org/2000/svg"><path 
+                height="2.3rem" width="2rem" xmlns="http://www.w3.org/2000/svg"><path 
                 d="M678.3 642.4c24.2-13 51.9-20.4 81.4-20.4h.1c3 0 4.4-3.6 2.2-5.6a371.67 371.67 
                 0 0 0-103.7-65.8c-.4-.2-.8-.3-1.2-.5C719.2 505 759.6 431.7 759.6 
                 349c0-137-110.8-248-247.5-248S264.7 212 264.7 349c0 82.7 40.4 156 102.6 201.1-.4.2-.8.3-1.2.5-44.7 

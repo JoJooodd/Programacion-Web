@@ -31,3 +31,18 @@
     text-shadow: 0 0 10px rgba(255, 218, 68, 0.5);
 }
 
+.sidebar button {
+    background-color: #2F5249;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 60px;
+}
+
+.sidebar button:hover {
+    background-color: #19493a;
+    transform: scale(1.1);
+}

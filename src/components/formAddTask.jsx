@@ -21,7 +21,7 @@ export default function TaskForm({ onAdd, show = false }) {
             onSubmit={handleSubmit}
             >
             <div className="form-section">
-                <label htmlFor="title">Título</label>
+                <label htmlFor="title"> <strong>Título</strong></label>
                 <input
                 id="title"
                 type="text"
@@ -32,7 +32,7 @@ export default function TaskForm({ onAdd, show = false }) {
             </div>
 
             <div className="form-section">
-                <label htmlFor="date">Fecha</label>
+                <label htmlFor="date"> <strong>Fecha</strong></label>
                 <input
                 id="date"
                 type="date"
@@ -42,7 +42,7 @@ export default function TaskForm({ onAdd, show = false }) {
             </div>
 
             <div className="form-section">
-                <label htmlFor="description">Descripción</label>
+                <label htmlFor="description"><strong>Descripción</strong></label>
                 <textarea
                 id="description"
                 placeholder="Agrega una descripción..."
