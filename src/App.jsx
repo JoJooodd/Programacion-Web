@@ -3,23 +3,22 @@ import "./App.css";
 import TaskForm from "./components/formAddTask.jsx";
 import SideBar from "./components/sideBar.jsx";
 import CardTask from "./components/cardTask.jsx";
+import { useLocalStorage } from "./hooks/useLocalStorage";
 
 function App() {
-  const [tasks, setTasks] = useState([]);
   const [showForm, setShowForm] = useState(false);
-  const nextIdRef = useRef(1);
-  const [filter, setFilter] = useState("all");   // 'all' | 'pending' | 'completed'
+  const [tasks, setTasks] = useLocalStorage("app:tasks", []);
+  const [filter, setFilter] = useLocalStorage("app:filter", "all"); // 'all' | 'pending' | 'completed'
+  const [nextId, setNextId] = useLocalStorage("app:nextId", 1);
 
   const handleAddTask = (task) => {
-    const id = nextIdRef.current++;
-    setTasks(prev => [...prev, { id, status: false, ...task }]);
+    setTasks(prev => [...prev, { id: nextId, status: false, ...task }]);
+    setNextId(n => n + 1);
     setShowForm(false);
   };
 
   const handleToggleStatus = (id) => {
-    setTasks(prev =>
-      prev.map(t => t.id === id ? { ...t, status: !t.status } : t)
-    );
+    setTasks(prev => prev.map(t => (t.id === id ? { ...t, status: !t.status } : t)));
   };
 
   const handleDeleteTask = (id) => {
