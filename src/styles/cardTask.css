@@ -1,0 +1,65 @@
+
+
+.card-task {
+    display: flex;
+    flex-direction: row;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin: 0 1rem 0 9rem;
+    align-items: left;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    
+}
+
+.card-task .details {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin: 0.5rem 0 0.5rem 2rem;
+    gap: 10px;
+}
+
+.card-task .details strong {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.card-task .details .date {
+    font-size: 1rem;
+}
+
+.card-task .details .description {
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.status {
+    border: none;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 30px;
+    cursor: pointer;
+    height: 80px;
+    width: 80px;
+    margin: 2rem 0 0 2rem;
+    text-align: center;
+}
+
+.status.completed {
+    background: #4caf50; 
+    color: #fff;
+}
+
+.status.pending {
+    background: #ff9800;
+    color: #fff;
+}
+
+.card-task p {
+    max-width: 100%; 
+    word-wrap: break-word;    
+    overflow-wrap: break-word; 
+    white-space: normal; 
+}

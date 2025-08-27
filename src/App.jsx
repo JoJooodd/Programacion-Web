@@ -2,6 +2,7 @@ import { useState } from "react";
 import "./App.css";
 import TaskForm from "./components/formAddTask.jsx";
 import SideBar from "./components/sideBar.jsx";
+import CardTask from "./components/cardTask.jsx";
 
 function App() {
   const [tasks, setTasks] = useState([]);
@@ -14,26 +15,36 @@ function App() {
     });
   };
 
+  const handleToggleStatus = (id) => {
+    setTasks(prev =>
+      prev.map(t => t.id === id ? { ...t, status: !t.status } : t)
+    );
+  };
+
   return (
     <>
       <div>
-        <div className="title">
-          <h1>Registro de Tareas</h1>
-          <p>Administra tus tareas fácilmente</p>
+        <SideBar />
+
+        <div className="task-list">
+          {tasks.map((t) => (
+            <CardTask
+              key={t.id}
+              id={t.id}
+              title={t.title}
+              date={t.date}
+              description={t.description}
+              status={t.status}
+              onToggle={handleToggleStatus}
+            />
+          ))}
         </div>
+
         <button onClick={() => setShowForm((prev) => !prev)}>
           {showForm ? "Ocultar Formulario" : "Ingresar Estudiante"}
         </button>
+
         <TaskForm onAdd={handleAddTask} show={showForm} />
-          {tasks.map((t) => (
-            <p>
-              <strong>
-              Tarea no: {t.id} <br />
-              {t.title}</strong><br />
-              Entregar: {t.date || "sin fecha"}<br />
-              {t.description}
-            </p>
-          ))}
       </div>
     </>
   );

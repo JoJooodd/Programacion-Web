@@ -5,12 +5,25 @@
   width: 100%;
 }
 
-.title h1 {
-  margin-bottom: 5px;
-  color: #2c3e50;
+button {
+  margin-top: 20px;
+  padding: 10px 20px 10px 20px; 
+  font-size: 16px;
+  background-color: #2F5249;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
 }
 
-.title p {
-  color: #7f8c8d;
-  font-size: 17px;
+button:hover {
+  background-color: #1C352D;
+}
+
+.task-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
 }
