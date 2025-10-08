@@ -39,6 +39,9 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     # my apps
     'videogame',
+    'developer',
+    'publisher',
+    'review',
 ]
 
 MIDDLEWARE = [
