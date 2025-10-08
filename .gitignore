@@ -10,7 +10,6 @@ __pycache__/
 venv/
 ENV/
 env/
-*.env
 
 # Archivos de configuración locales
 *.sqlite3
