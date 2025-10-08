@@ -1,12 +1,36 @@
-# 📁 Programación Web 💻
-Este repositorio será destinado para las tareas del curso de Programación Web 💻
+# 📁 Web Programming 💻
 
-## 👨‍💻 Autor
+# HW-06  
+## Docker Images  
+### Steps to run the application
 
-- **Nombre:** Josué Bautista
-- **Curso:** Programación Web  
-- **Institución:** [Universidad Rafael Landívar](https://principal.url.edu.gt/)  
+1. **Build containers**
+   ```bash
+   docker compose build
+   ```
 
-## 📝 Notas
+2. **Run containers**
+   ```bash
+   docker compose up -d
+   ```
 
-Este repositorio se irá actualizando constantemente conforme avance el curso.
+3. **Verify that everything is running**
+   ```bash
+   docker ps
+   ```
+
+4. **Apply database migrations**
+   ```bash
+   docker compose exec web python manage.py migrate
+   ```
+
+Once all steps are complete, open your browser and go to:  
+http://localhost:8000/
+
+---
+
+## 👨‍💻 Author
+
+- **Name:** Josué Bautista  
+- **Course:** Web Programming  
+- **Institution:** [Universidad Rafael Landívar](https://principal.url.edu.gt/)
