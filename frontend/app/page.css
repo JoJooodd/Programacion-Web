@@ -1,0 +1,41 @@
+.container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    border: none;
+    background: #e5e7eb;
+    color: #111827;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.tabs button:hover {
+    background: #cbd5e1;
+}
+
+.tabs button.active {
+    background: #0f172a;
+    color: white;
+}
+
+.tab-content {
+    margin-top: 20px;
+}

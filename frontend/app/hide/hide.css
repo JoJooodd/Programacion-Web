@@ -1,0 +1,52 @@
+.hide-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hide-container textarea {
+    resize: none;
+    width: 100%;
+    min-height: 100px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    padding: 10px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.hide-container textarea:focus {
+    border-color: #0f172a;
+    outline: none;
+}
+
+.hide-container button {
+    background: #0f172a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.hide-container button:hover {
+    background: #1e293b;
+}
+
+.hide-container button:disabled {
+    background: #64748b;
+    cursor: not-allowed;
+}
+
+.hide-result {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: #0f0f0f;
+    border-radius: 8px;
+    padding: 10px;
+    gap: 5px;
+}

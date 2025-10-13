@@ -1,0 +1,56 @@
+.reveal-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.reveal-container input {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.reveal-container input:focus {
+    border-color: #0f172a;
+    outline: none;
+}
+
+.reveal-container button {
+    background: #0f172a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.reveal-container button:hover {
+    background: #1e293b;
+}
+
+.reveal-success {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: #0f0f0f;
+    border-radius: 8px;
+    padding: 10px;
+    gap: 5px;
+}
+
+.reveal-error {
+    background: #fee2e2;
+    color: #991b1b;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 10px;
+    gap: 5px;
+}
