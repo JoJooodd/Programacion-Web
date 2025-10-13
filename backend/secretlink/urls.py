@@ -16,7 +16,10 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from api import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('api/hide/', views.hide_secret),
+    path('api/reveal/', views.reveal_secret),
 ]
